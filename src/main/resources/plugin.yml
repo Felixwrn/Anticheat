@@ -2,5 +2,5 @@
 name: AdvancedAntiCheat
 version: b0.1
 main: de.anticheat.Main
-api-version: '26.3'
+api-version: '26.4'
 author: Felixwrn
